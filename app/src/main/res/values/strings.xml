@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wake on LAN</string>
+    <string name="widget_description">Bật máy tính từ xa trong mạng LAN bằng một chạm (có bảo mật vân tay)</string>
+</resources>
